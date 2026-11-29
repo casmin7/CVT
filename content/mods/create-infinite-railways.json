@@ -1,0 +1,23 @@
+{
+  "name": "Create: Infinite Railways",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "vxjWPILz",
+      "slug": "create-infinite-railways",
+      "versionId": "ydCa8OFZ",
+      "versionNumber": "0.3.1",
+      "filename": "create-infinite-railways-0.3.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/vxjWPILz/versions/ydCa8OFZ/create-infinite-railways-0.3.1.jar",
+      "sha1": "45679e7dd7478ecace6ea399d2f5dc2f12311fa6",
+      "sha512": "d3d4a4a1eddb9b1c99ea682000f8351e241027ca5ddcfe318903871bd2ee8729f8de8393b047a7f61a4c6c30ef92a8cd8205516a3d0848c3bc090172c0e38549",
+      "fileSize": 1409892
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

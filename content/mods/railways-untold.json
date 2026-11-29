@@ -1,0 +1,25 @@
+{
+  "name": "Railways Untold",
+  "side": "auto",
+  "explicit": false,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "R7r9n6Wu",
+      "slug": "railways-untold",
+      "versionId": "guWxFvi4",
+      "versionNumber": "1.2.2",
+      "filename": "railwaysuntold-1.21.1-neoforge-1.2.2.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/R7r9n6Wu/versions/guWxFvi4/railwaysuntold-1.21.1-neoforge-1.2.2.jar",
+      "sha1": "a6ca8ffa029f97b82d371d4b80bc0d25abb07a48",
+      "sha512": "36f7f2f6717ec251bb4b8aa9cae3d50d272efe0fa8a47066dbd7cb44ebf88bb21b4a5f377001cec6c17f9d2dc963117e4ed524c22dca9602af63679c5183e308",
+      "fileSize": 1725755
+    }
+  },
+  "dependents": [
+    "vxjWPILz"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

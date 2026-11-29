@@ -1,0 +1,84 @@
+{
+  "files": [
+    {
+      "path": "content/mods/ae2.json",
+      "sha1": "050baea0d07a2ded5ff1cd754f021eeb01aae06b"
+    },
+    {
+      "path": "content/mods/appleskin.json",
+      "sha1": "0d7464a310020b7a0ce306927a2f66e63abf2d6b"
+    },
+    {
+      "path": "content/mods/applied-energistics-2-wireless-terminals.json",
+      "sha1": "508814b5c6c73b30da685286f12d3e07efa4cb67"
+    },
+    {
+      "path": "content/mods/chat-heads.json",
+      "sha1": "345719b357f6fbbcfb8e0941eb03d9b8d99e2d98"
+    },
+    {
+      "path": "content/mods/create-aeronautics.json",
+      "sha1": "c2613ffcacebe941514f12501225af78f6efaae2"
+    },
+    {
+      "path": "content/mods/create-electro-energetics.json",
+      "sha1": "46edf45459e99b0859f04d6b4226ed323b148540"
+    },
+    {
+      "path": "content/mods/create-infinite-railways.json",
+      "sha1": "49e16ddb583c3ead12c16f73a5f5d3439a79a004"
+    },
+    {
+      "path": "content/mods/create.json",
+      "sha1": "851423f52d9b61da95512410b56be40fe03387b3"
+    },
+    {
+      "path": "content/mods/entityculling.json",
+      "sha1": "1e7d35f6672076a2a4b58ad419f8fb0d548c43e1"
+    },
+    {
+      "path": "content/mods/ferrite-core.json",
+      "sha1": "29f87c9a4280abe96b7c7266488d2d4cf323be15"
+    },
+    {
+      "path": "content/mods/guideme.json",
+      "sha1": "c0f935c0b6893c20a771f595e41c0cd12ba19257"
+    },
+    {
+      "path": "content/mods/immediatelyfast.json",
+      "sha1": "75fd9033066564b102e8076c9b7b347c0d1ee7ad"
+    },
+    {
+      "path": "content/mods/iris.json",
+      "sha1": "5eccc45bf3e2acd46b3d69f91eae94eedf832c50"
+    },
+    {
+      "path": "content/mods/lithium.json",
+      "sha1": "51309bafcbab940efe3f2100171a6f673f901d90"
+    },
+    {
+      "path": "content/mods/mouse-tweaks.json",
+      "sha1": "9f6e2f2f1f2d235a51fb654250430398c8283a4f"
+    },
+    {
+      "path": "content/mods/not-enough-animations.json",
+      "sha1": "4837660e0b49a3f2969b23935545ac25765d70bd"
+    },
+    {
+      "path": "content/mods/railways-untold.json",
+      "sha1": "e26fc659d2f28479f1657f12a70f4e809b2415df"
+    },
+    {
+      "path": "content/mods/reeses-sodium-options.json",
+      "sha1": "3c991c53ab7d0391e5c5faae2c59c4c6c23ef155"
+    },
+    {
+      "path": "content/mods/sable.json",
+      "sha1": "4b5f2ba3a5c784dee68f0e0c88849bac3f398041"
+    },
+    {
+      "path": "content/mods/sodium.json",
+      "sha1": "2f886df920aa4ee6b09ad1f919af70238999123e"
+    }
+  ]
+}
