@@ -253,10 +253,6 @@
       "sha1": "74bf71607fcfedad2d80d67aaf79bdb699efc77d"
     },
     {
-      "path": "content/mods/punchymoves.json",
-      "sha1": "a3916e5c72197ca197e0bed9efa871ba65b06d3b"
-    },
-    {
       "path": "content/mods/railways-untold.json",
       "sha1": "e26fc659d2f28479f1657f12a70f4e809b2415df"
     },
@@ -485,6 +481,10 @@
       "sha1": "4bf6eb6d04a58a4d82c6b74897e14fbcb9416e99"
     },
     {
+      "path": "overrides/config/cwb.json",
+      "sha1": "a6055990c58d09e2719426959c538fa8969edd8e"
+    },
+    {
       "path": "overrides/config/droneworks-common.toml",
       "sha1": "44040a69c87672dbf013ee53b5a2f7616cea4625"
     },
@@ -570,7 +570,7 @@
     },
     {
       "path": "overrides/config/iris.properties",
-      "sha1": "246f2f52338d9bd9b6ee49d42589e9039ff0b1d5"
+      "sha1": "52b49d9be51f5639f1529970d5f03d83e5341878"
     },
     {
       "path": "overrides/config/jade/hide-blocks.json",
@@ -667,6 +667,10 @@
     {
       "path": "overrides/config/punchy/triggerable-keybindings.json",
       "sha1": "17405d52f7d75553e77bf5d5c9abb8c22c83b040"
+    },
+    {
+      "path": "overrides/config/punchy_moves/tutorial_seen_v1",
+      "sha1": "9fbafc853fa492a0a820a4509ff9b384a73c21b0"
     },
     {
       "path": "overrides/config/railways-untold/config.toml",
@@ -794,7 +798,7 @@
     },
     {
       "path": "overrides/config/zfastnoise.mixin.properties",
-      "sha1": "6b07063816d41d2dc7a01f67c368e6d0e53aaf92"
+      "sha1": "86aeeef25aa42c9af38e488a7d6bf45ce071983d"
     },
     {
       "path": "overrides/icon.png",
@@ -802,7 +806,11 @@
     },
     {
       "path": "overrides/options.txt",
-      "sha1": "13d6a3222bf57e00541dcde503d8683231634abe"
+      "sha1": "ddd830d6a1e6f7e19339085869caac9716bb5d9c"
+    },
+    {
+      "path": "overrides/servers.dat",
+      "sha1": "6e3b43692029a9d10dc0de3a46a33bc518bf888c"
     }
   ]
 }
