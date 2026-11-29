@@ -1,0 +1,25 @@
+{
+  "name": "Konfig",
+  "side": "auto",
+  "explicit": false,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "pp7kIrlM",
+      "slug": "konfig",
+      "versionId": "XPzKMqRr",
+      "versionNumber": "0.10.3+1.21.1",
+      "filename": "konfig-neoforge-0.10.3+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/pp7kIrlM/versions/XPzKMqRr/konfig-neoforge-0.10.3%2B1.21.1.jar",
+      "sha1": "a4ec41e9fd8017eda3782b25eaaa7fc9dac30555",
+      "sha512": "08bd34166d4c66035d3d55508f9acd118295437499d47ab7c840971c64ec5c08cff8c1433a91ead5c89b5fa51b73169c2025a67c2d235a43caeb37c50b12e9fb",
+      "fileSize": 1080204
+    }
+  },
+  "dependents": [
+    "VTnHoofC"
+  ],
+  "clientSide": "unknown",
+  "serverSide": "unknown"
+}

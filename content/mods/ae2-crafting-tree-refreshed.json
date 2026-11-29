@@ -1,0 +1,23 @@
+{
+  "name": "AE2: Crafting Tree Refreshed",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "a1RwDz90",
+      "slug": "ae2-crafting-tree-refreshed",
+      "versionId": "35O4yt0D",
+      "versionNumber": "1.0.1",
+      "filename": "ae2ct-1.0.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/a1RwDz90/versions/35O4yt0D/ae2ct-1.0.1.jar",
+      "sha1": "8d2b789b492c6bbbe31c9c7bae34749fe52f2edc",
+      "sha512": "bac5d0a03ae6c34de1b2db0829e0aeb5f09465945c593b7ebfd0ceaf14822c8653303824a53f5bee7060371178009fffdda12336e5765c5865385344486fed42",
+      "fileSize": 474215
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

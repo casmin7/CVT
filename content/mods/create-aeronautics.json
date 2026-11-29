@@ -18,7 +18,12 @@
     }
   },
   "dependents": [
-    "MUCGQaGv"
+    "Gxj4Ihed",
+    "MUCGQaGv",
+    "uKFK3MBp"
+  ],
+  "optionalDependents": [
+    "E0SdeAoH"
   ],
   "clientSide": "required",
   "serverSide": "required"

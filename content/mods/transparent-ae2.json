@@ -1,0 +1,23 @@
+{
+  "name": "Transparent AE2",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "wsI2EIsm",
+      "slug": "transparent-ae2",
+      "versionId": "VBUatDsp",
+      "versionNumber": "1.21.1-1.2.0",
+      "filename": "transparentae2-1.21.1-1.2.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/wsI2EIsm/versions/VBUatDsp/transparentae2-1.21.1-1.2.0.jar",
+      "sha1": "ed2c5e80f2cd5c42ad9fc05ab8b3f8e832c16255",
+      "sha512": "9c3b8e8c6c34f4ec361f640f974b3286b90305f8b495c3bddfbe0c1dff905496acda6ca5a10c769c4a50ee88267467a1ac25653383a50e8cddcf8342fdd8d304",
+      "fileSize": 82245
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Sort It Out!",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "jcOSOvm1",
+      "slug": "sort-it-out",
+      "versionId": "gmT31oC7",
+      "versionNumber": "1.5.0+1.21.1",
+      "filename": "sort_it_out-neoforge-1.5.0+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/jcOSOvm1/versions/gmT31oC7/sort_it_out-neoforge-1.5.0%2B1.21.1.jar",
+      "sha1": "142a3fcc699779337e934adb8ffa068fe94d8433",
+      "sha512": "abe1d9fc56498ad07c4839b10de42ac21472f4a283c55b60b40aedae89e1da099d87d2d3945039d2da452df9955d943b1a7896374be3ad9ada0fd309b935cea1",
+      "fileSize": 109578
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "optional"
+}

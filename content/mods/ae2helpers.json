@@ -1,0 +1,23 @@
+{
+  "name": "ae2helpers",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "NkrWGiBU",
+      "slug": "ae2helpers",
+      "versionId": "lP1rypeP",
+      "versionNumber": "1.0.1",
+      "filename": "ae2helpers-1.0.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/NkrWGiBU/versions/lP1rypeP/ae2helpers-1.0.1.jar",
+      "sha1": "37005b1380af93013900f83140a70d95b4b48c70",
+      "sha512": "284fbd8504d644df7026cb64ecd6324c161da98246021bbe6f0cd0285419fd1fb8ceb7fbf040b23f24274271ccfcd3829a6a3c27a5a6aa16a7cf9dc907a53211",
+      "fileSize": 61121
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

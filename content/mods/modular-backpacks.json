@@ -1,0 +1,23 @@
+{
+  "name": "Modular Backpacks",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "jtYm4JYX",
+      "slug": "modular-backpacks",
+      "versionId": "7YwXrzdD",
+      "versionNumber": "0.2.12",
+      "filename": "modular_backpacks-0.2.12.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/jtYm4JYX/versions/7YwXrzdD/modular_backpacks-0.2.12.jar",
+      "sha1": "aa8b923eac74d977e00f46d3cd81e53ff6c10c60",
+      "sha512": "45abde2ed25ce0bb6846f8049259f25959de95a0423f9f3a15a4e3efe727a8230fa21897d85fefdc5620b392e8042276baddc2818ad6913766493de7a0d536ff",
+      "fileSize": 2938019
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

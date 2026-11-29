@@ -18,6 +18,9 @@
     }
   },
   "dependents": [],
+  "optionalDependents": [
+    "CVRzrXGP"
+  ],
   "clientSide": "required",
   "serverSide": "unsupported"
 }

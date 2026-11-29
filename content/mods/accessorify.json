@@ -1,0 +1,23 @@
+{
+  "name": "Accessorify",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "CVRzrXGP",
+      "slug": "accessorify",
+      "versionId": "CmysSYMR",
+      "versionNumber": "2.3.6+1.21.1",
+      "filename": "accessorify-2.3.6+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/CVRzrXGP/versions/CmysSYMR/accessorify-2.3.6%2B1.21.1.jar",
+      "sha1": "f303961a0390f1ecf0d2a53cd81375261b6e1dfa",
+      "sha512": "26f758be722b2eef19913ff727a91282ef8eb70ea35da1df2da336a5419473f8e92b82d5cfad3e0dc67fd75f396c7c5d07fbc9b07156c02cd0632ac1bcfcc0a9",
+      "fileSize": 275047
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

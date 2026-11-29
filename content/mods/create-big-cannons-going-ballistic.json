@@ -1,0 +1,25 @@
+{
+  "name": "Create Big Cannons: Going Ballistic",
+  "side": "auto",
+  "explicit": false,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "xxaCKdq3",
+      "slug": "create-big-cannons-going-ballistic",
+      "versionId": "jZYqOybZ",
+      "versionNumber": "0.3.3",
+      "filename": "cbc_going_ballistic-0.3.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/xxaCKdq3/versions/jZYqOybZ/cbc_going_ballistic-0.3.3.jar",
+      "sha1": "e111a251788801bccb84013c658a2205e958a49e",
+      "sha512": "5cdff917ad47a538998b4b0852185e91bf6c329133a294d0c0dc1b43b81568f38b03c7352e23abca4abf65e49960a513217eb8c691d640c4583976fe8d41d8c4",
+      "fileSize": 214838
+    }
+  },
+  "dependents": [
+    "Gxj4Ihed"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

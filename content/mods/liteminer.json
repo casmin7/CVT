@@ -1,0 +1,23 @@
+{
+  "name": "Liteminer",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "VTnHoofC",
+      "slug": "liteminer",
+      "versionId": "b0WlXoBW",
+      "versionNumber": "4.7.2+1.21.1",
+      "filename": "liteminer-neoforge-4.7.2+1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/VTnHoofC/versions/b0WlXoBW/liteminer-neoforge-4.7.2%2B1.21.1.jar",
+      "sha1": "a693100c069227d2b03bf74ebf05f1afbfd41356",
+      "sha512": "76e6d34bc61c5b626d7bf3133eaa2ec408443fa32529805323eabdd9c803545036669001ec57830392ae75742841ffe29aa03e4fca15bb0ce213b0e8f4d0622b",
+      "fileSize": 191848
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

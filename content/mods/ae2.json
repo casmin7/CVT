@@ -18,7 +18,8 @@
     }
   },
   "dependents": [
-    "pNabrMMw"
+    "pNabrMMw",
+    "wsI2EIsm"
   ],
   "clientSide": "required",
   "serverSide": "required"

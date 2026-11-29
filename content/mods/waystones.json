@@ -1,0 +1,23 @@
+{
+  "name": "Waystones",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "LOpKHB2A",
+      "slug": "waystones",
+      "versionId": "sE6fMBGR",
+      "versionNumber": "21.1.47+neoforge-1.21.1",
+      "filename": "waystones-neoforge-1.21.1-21.1.47.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/LOpKHB2A/versions/sE6fMBGR/waystones-neoforge-1.21.1-21.1.47.jar",
+      "sha1": "51c3390c2555416979905f9d1b05ebc1a4de29c8",
+      "sha512": "24ee96445e68827b66d4e64e9670c6df4a635300afab7909a99764bf00182d1d0ea48808ae2d5041143dbad425662068f9ccdc55ad21bbdf9ed9e64f7c9e4d35",
+      "fileSize": 1254420
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

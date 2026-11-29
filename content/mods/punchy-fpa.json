@@ -1,0 +1,23 @@
+{
+  "name": "Punchy!",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "8aoMKplv",
+      "slug": "punchy-fpa",
+      "versionId": "aVZEe0j8",
+      "versionNumber": "3.2b",
+      "filename": "punchy-3.2b-neoforge-1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/8aoMKplv/versions/aVZEe0j8/punchy-3.2b-neoforge-1.21.1.jar",
+      "sha1": "a334fcb563a4a6a283305669ba5c9e8fbc7f6764",
+      "sha512": "6f8426512d5ba99e356a151f4c73f85e6d287e6e2c19756b88037f7cf443e758cf2cbfb7964ba8e00ccd3ecb5826b572302e20bf1236e7a6d1e9676d541feb3d",
+      "fileSize": 4523878
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "unsupported"
+}
