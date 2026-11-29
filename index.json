@@ -5,6 +5,10 @@
       "sha1": "050baea0d07a2ded5ff1cd754f021eeb01aae06b"
     },
     {
+      "path": "content/mods/aeroengine.json",
+      "sha1": "cbce8dad49daed08c90542e8ce7fe8c28b0be41d"
+    },
+    {
       "path": "content/mods/appleskin.json",
       "sha1": "0d7464a310020b7a0ce306927a2f66e63abf2d6b"
     },
@@ -13,12 +17,32 @@
       "sha1": "508814b5c6c73b30da685286f12d3e07efa4cb67"
     },
     {
+      "path": "content/mods/bookshelf-lib.json",
+      "sha1": "73fb375fa9b2ad4bd6d4cd810cac9f13e41b3fd5"
+    },
+    {
+      "path": "content/mods/c2me-neoforge.json",
+      "sha1": "1ba00aec2a4c3968b64b76d55df5c3ce63898779"
+    },
+    {
+      "path": "content/mods/carbon-config.json",
+      "sha1": "b6b4301dbe31880279e1e0ff1a9684066e595e16"
+    },
+    {
       "path": "content/mods/chat-heads.json",
       "sha1": "345719b357f6fbbcfb8e0941eb03d9b8d99e2d98"
     },
     {
+      "path": "content/mods/coroutil.json",
+      "sha1": "d51bcebe04afbcc82bcc4d247b227c39d21f70fb"
+    },
+    {
       "path": "content/mods/create-aeronautics.json",
-      "sha1": "c2613ffcacebe941514f12501225af78f6efaae2"
+      "sha1": "5ab94eb290752a2c283b211d3e5440eb1a005f17"
+    },
+    {
+      "path": "content/mods/create-droneworks-simulated.json",
+      "sha1": "81df97197d5531e85b678e037d7d7811725e66f1"
     },
     {
       "path": "content/mods/create-electro-energetics.json",
@@ -33,8 +57,28 @@
       "sha1": "851423f52d9b61da95512410b56be40fe03387b3"
     },
     {
+      "path": "content/mods/distant-horizons-seedgen.json",
+      "sha1": "348ff18470219c72f0b156bed9391a3e41723f43"
+    },
+    {
+      "path": "content/mods/distanthorizons.json",
+      "sha1": "90c79d376f34b04a991e13c3d99747481236c2c7"
+    },
+    {
+      "path": "content/mods/emi.json",
+      "sha1": "5297305a3d582fddd9ce83e9d4617a46ee36fe26"
+    },
+    {
+      "path": "content/mods/enchantment-descriptions.json",
+      "sha1": "e096a459d6765a54be2c05aff33acc26c5ae2bc6"
+    },
+    {
       "path": "content/mods/entityculling.json",
       "sha1": "1e7d35f6672076a2a4b58ad419f8fb0d548c43e1"
+    },
+    {
+      "path": "content/mods/fast-ip-ping.json",
+      "sha1": "c5c901b2a986906b85101127b7bcdca1c33ce482"
     },
     {
       "path": "content/mods/ferrite-core.json",
@@ -53,8 +97,20 @@
       "sha1": "5eccc45bf3e2acd46b3d69f91eae94eedf832c50"
     },
     {
+      "path": "content/mods/jade.json",
+      "sha1": "199946982cfda7cfdd14c9a3cc2ba99cf09df9ea"
+    },
+    {
+      "path": "content/mods/lambdynamiclights.json",
+      "sha1": "cec10ce7221dbac2be6a9ce0283fdb8f1c103d4f"
+    },
+    {
       "path": "content/mods/lithium.json",
       "sha1": "51309bafcbab940efe3f2100171a6f673f901d90"
+    },
+    {
+      "path": "content/mods/modernfix.json",
+      "sha1": "b736badd55516e3e9c8e26f2e9110d658f362644"
     },
     {
       "path": "content/mods/mouse-tweaks.json",
@@ -63,6 +119,10 @@
     {
       "path": "content/mods/not-enough-animations.json",
       "sha1": "4837660e0b49a3f2969b23935545ac25765d70bd"
+    },
+    {
+      "path": "content/mods/prickle.json",
+      "sha1": "5cb7700bc39c4b09b95dd2af95a6919a43e835f0"
     },
     {
       "path": "content/mods/railways-untold.json",
@@ -79,6 +139,18 @@
     {
       "path": "content/mods/sodium.json",
       "sha1": "2f886df920aa4ee6b09ad1f919af70238999123e"
+    },
+    {
+      "path": "content/mods/tmrv.json",
+      "sha1": "e07768afb9d06ca3fb5d90628e395a5f025bc806"
+    },
+    {
+      "path": "content/mods/what-are-they-up-to.json",
+      "sha1": "5fe1c1560d32efcf5ee9d3c0a21a600aa6f7261a"
+    },
+    {
+      "path": "content/mods/zfastnoise.json",
+      "sha1": "757320931c822e7a1e38edb991436e7f96d9123a"
     }
   ]
 }

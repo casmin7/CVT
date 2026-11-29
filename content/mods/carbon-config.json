@@ -1,0 +1,25 @@
+{
+  "name": "Carbon Config",
+  "side": "auto",
+  "explicit": false,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "1jDdpgcc",
+      "slug": "carbon-config",
+      "versionId": "v0OYRX00",
+      "versionNumber": "2.0.3",
+      "filename": "CarbonConfig-Neoforge-1.21.1-2.0.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/1jDdpgcc/versions/v0OYRX00/CarbonConfig-Neoforge-1.21.1-2.0.3.jar",
+      "sha1": "341252a8a57211cf62488d0e24ae2f10ce3bc2e6",
+      "sha512": "4aab1ed5e2f8857559e821239f6f2d04f607c2748137b81b2f99b2fa03888ab3e3fb02de49cd4d27f2da69cbabb7e36959f724f341a72c09e28cb8a1fef3978a",
+      "fileSize": 1289008
+    }
+  },
+  "dependents": [
+    "MUCGQaGv"
+  ],
+  "clientSide": "required",
+  "serverSide": "required"
+}

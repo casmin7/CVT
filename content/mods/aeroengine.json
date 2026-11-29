@@ -1,0 +1,23 @@
+{
+  "name": "AeroEngine",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "CRh10iJF",
+      "slug": "aeroengine",
+      "versionId": "eqi1VZul",
+      "versionNumber": "1.3.0",
+      "filename": "AeroEngine-1.3.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/CRh10iJF/versions/eqi1VZul/AeroEngine-1.3.0.jar",
+      "sha1": "071a030a04ee45ccd611f719e7095341ddaf30af",
+      "sha512": "4312cde8482ded0f1a01010660313ac7af53ca3851d3fadb327c240297c7dc39e3f384cf4c8baf0ee88440b170f6b2cfb388a6c7ff6aeb8955d22aab82815833",
+      "fileSize": 1589690
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}
