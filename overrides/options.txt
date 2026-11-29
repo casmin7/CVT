@@ -109,8 +109,8 @@ key_key.smoothCamera:key.keyboard.unknown
 key_key.fullscreen:key.keyboard.f11
 key_key.spectatorOutlines:key.keyboard.unknown
 key_key.swapOffhand:key.keyboard.f
-key_key.saveToolbarActivator:key.keyboard.c
-key_key.loadToolbarActivator:key.keyboard.x
+key_key.saveToolbarActivator:key.keyboard.unknown
+key_key.loadToolbarActivator:key.keyboard.unknown
 key_key.advancements:key.keyboard.l
 key_key.hotbar.1:key.keyboard.1
 key_key.hotbar.2:key.keyboard.2
@@ -122,7 +122,7 @@ key_key.hotbar.7:key.keyboard.7
 key_key.hotbar.8:key.keyboard.8
 key_key.hotbar.9:key.keyboard.9
 key_lambdynlights.key.toggle_fps_dynamic_lighting:key.keyboard.unknown
-key_key.liteminer.veinmine:key.keyboard.grave.accent
+key_key.liteminer.veinmine:key.mouse.5
 key_treechop.key.toggle_chopping:key.keyboard.unknown
 key_treechop.key.cycle_sneak_behavior:key.keyboard.unknown
 key_treechop.key.open_settings_overlay:key.keyboard.n
@@ -221,10 +221,6 @@ key_create_radar.key.binocular.fire:key.mouse.left
 key_key.carbon_config.key:key.keyboard.keypad.enter
 key_key.carbon_config.dep:key.keyboard.keypad.add
 key_key.entityculling.toggle:key.keyboard.unknown
-key_key.punchy_moves.camera_toggle_v:key.keyboard.v
-key_key.punchy_moves.camera_editor:key.keyboard.f7
-key_key.punchy_moves.free_camera:key.keyboard.b
-key_key.punchy_moves.emote_menu:key.keyboard.c
 key_key.punchy.triggerable.punchy_sword_inspect_old:key.keyboard.j
 key_key.punchy.triggerable.punchy_sword_inspect_rework:key.keyboard.g
 soundCategory_master:1.0

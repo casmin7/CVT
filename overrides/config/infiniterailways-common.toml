@@ -347,7 +347,7 @@
 [OverheadWires]
 	#Which mod's catenary to build. AUTO = Pantographs & Wires when installed, else Electro Energetics.
 	#Allowed Values: AUTO, PANTOGRAPHS_AND_WIRES, ELECTRO_ENERGETICS
-	catenaryMod = "AUTO"
+	catenaryMod = "ELECTRO_ENERGETICS"
 	#Height of the contact wire above the track, in blocks. Only applies to track placed from now on.
 	# Default: 6
 	# Range: 4 ~ 10
@@ -357,7 +357,7 @@
 	# Range: 8 ~ 64
 	mastSpacing = 32
 	#Pantographs & Wires mast block to use.
-	mastBlock = "pantographsandwires:h_beam_mast_galvanized"
+	mastBlock = "pantographsandwires:h_beam_mast_"
 	#Pole the Electro Energetics catenary holders hang from.
 	poleBlock = "electroenergetics:concrete_pole"
 

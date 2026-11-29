@@ -1,6 +1,6 @@
 # CVT
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 61 mods (21 dependencies), 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 62 mods (21 dependencies), 1 shader
 
 ## Contents
 
@@ -53,6 +53,7 @@
 - [Ok Zoomer - It's Zoom!](https://modrinth.com/project/ok-zoomer) `10.0.0-beta.13+neo`
 - [Punchy!](https://modrinth.com/project/punchy-fpa) `3.2b`
 - [Reese's Sodium Options](https://modrinth.com/project/reeses-sodium-options) `mc1.21.1-2.2.6+neoforge`
+- [Skin Restorer](https://modrinth.com/project/skinrestorer) `2.11.1+1.21-neoforge`
 - [Sodium](https://modrinth.com/project/sodium) `mc1.21.1-0.8.13-neoforge`
 - [Sodium Extra](https://modrinth.com/project/sodium-extra) `mc1.21.1-0.9.5+neoforge`
 - [Sort It Out!](https://modrinth.com/project/sort-it-out) `1.5.0+1.21.1`

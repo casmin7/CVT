@@ -269,6 +269,10 @@
       "sha1": "d57a898f012f66c6f01e047b5a644b10679203c0"
     },
     {
+      "path": "content/mods/skinrestorer.json",
+      "sha1": "17dc116af1a9ff91842ea4213ea163bbb1c1152a"
+    },
+    {
       "path": "content/mods/sodium-extra.json",
       "sha1": "fd0f73083c23d5c52412152f11cd8f6d4c72156e"
     },
@@ -562,7 +566,7 @@
     },
     {
       "path": "overrides/config/infiniterailways-common.toml",
-      "sha1": "2839b64a2ceef652c5c5d9e92f728a56e2da95e2"
+      "sha1": "b353990ad0245cf0a13012f2f86b99c9c0c0dcd4"
     },
     {
       "path": "overrides/config/iris-excluded.json",
@@ -570,7 +574,7 @@
     },
     {
       "path": "overrides/config/iris.properties",
-      "sha1": "52b49d9be51f5639f1529970d5f03d83e5341878"
+      "sha1": "dea83cfa556738e5b436382af71858f7f63ade50"
     },
     {
       "path": "overrides/config/jade/hide-blocks.json",
@@ -798,7 +802,7 @@
     },
     {
       "path": "overrides/config/zfastnoise.mixin.properties",
-      "sha1": "86aeeef25aa42c9af38e488a7d6bf45ce071983d"
+      "sha1": "71becee53b3400a934c37df3e8ca782ad886fd91"
     },
     {
       "path": "overrides/icon.png",
@@ -806,7 +810,7 @@
     },
     {
       "path": "overrides/options.txt",
-      "sha1": "ddd830d6a1e6f7e19339085869caac9716bb5d9c"
+      "sha1": "2b03addc9863e8eb379ef13af501577045f9e61a"
     },
     {
       "path": "overrides/servers.dat",
