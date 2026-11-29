@@ -1,0 +1,23 @@
+{
+  "name": "Xaero Head Tracker",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "ckFfIvjk",
+      "slug": "xaero-head-tracker",
+      "versionId": "rIkCojmo",
+      "versionNumber": "2.3.0+neoforge-1.21.1",
+      "filename": "XaeroHeadTracker-2.3.0-neoforge-1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/ckFfIvjk/versions/rIkCojmo/XaeroHeadTracker-2.3.0-neoforge-1.21.1.jar",
+      "sha1": "4cab76d0e2a67d79d3b5edff24c850acb18174e8",
+      "sha512": "61fc76afd2a721d5012cc936f95e1bef076d3ec03802943de2de455f62fa0dbda8107c7344d517d36232bd4f50eb77acef4e03d793e17e4d3cd21aeaee1c312e",
+      "fileSize": 298591
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "required"
+}

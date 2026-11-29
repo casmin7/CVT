@@ -121,6 +121,10 @@
       "sha1": "4837660e0b49a3f2969b23935545ac25765d70bd"
     },
     {
+      "path": "content/mods/ok-zoomer.json",
+      "sha1": "bb4cf3cb3a22cc184ad2573693b02ba9645b426b"
+    },
+    {
       "path": "content/mods/prickle.json",
       "sha1": "5cb7700bc39c4b09b95dd2af95a6919a43e835f0"
     },
@@ -149,8 +153,284 @@
       "sha1": "5fe1c1560d32efcf5ee9d3c0a21a600aa6f7261a"
     },
     {
+      "path": "content/mods/xaero-head-tracker.json",
+      "sha1": "285082f359ef2169ac44cbba6ae0f767cbc55b6d"
+    },
+    {
+      "path": "content/mods/xaeros-minimap.json",
+      "sha1": "1b13e2f1961c715ee8498afa8bebe6319ea4cbef"
+    },
+    {
+      "path": "content/mods/xaeros-world-map.json",
+      "sha1": "f2c7098c6ee20e3c841daaa1bf5524829201326e"
+    },
+    {
       "path": "content/mods/zfastnoise.json",
       "sha1": "757320931c822e7a1e38edb991436e7f96d9123a"
+    },
+    {
+      "path": "overrides/config/CoroUtil/General.toml",
+      "sha1": "3bd7d98616d2c4ff4ee7c8e12257bf7e5891d955"
+    },
+    {
+      "path": "overrides/config/DistantHorizons.toml",
+      "sha1": "311c6e676bc37201366addd5f798f8e96b3af2aa"
+    },
+    {
+      "path": "overrides/config/MouseTweaks.cfg",
+      "sha1": "651b3e4db2d430dc1da3566b2984b264061a6794"
+    },
+    {
+      "path": "overrides/config/ae2-client.toml",
+      "sha1": "a391df31fd8d0fdc7e3f5d145c55a1037856b88f"
+    },
+    {
+      "path": "overrides/config/ae2-common.toml",
+      "sha1": "d35002751f4f8bb5818856ca4b7e9fd4ec84b760"
+    },
+    {
+      "path": "overrides/config/ae2wtlib-client.toml",
+      "sha1": "7b0435f12c92aa154f48ca250976d50d37490881"
+    },
+    {
+      "path": "overrides/config/ae2wtlib.toml",
+      "sha1": "a6e6f2768fb48a3f84cef4d19d22d58a59976672"
+    },
+    {
+      "path": "overrides/config/aeroengineering-client.toml",
+      "sha1": "88bc4ba13a5671ef432a8e5f6af461a5d0dd186e"
+    },
+    {
+      "path": "overrides/config/aeroengineering-server.toml",
+      "sha1": "48ba0535b0282c769cc77cff619bb7effd1402c4"
+    },
+    {
+      "path": "overrides/config/aeronautics-client.toml",
+      "sha1": "bfeef9cdbcd934c4bbce58f3e25dd303845de5ee"
+    },
+    {
+      "path": "overrides/config/aeronautics-server.toml",
+      "sha1": "427bd55fa8cea09a79f6d00947cbca9944a36dd5"
+    },
+    {
+      "path": "overrides/config/appleskin-client.toml",
+      "sha1": "e3b64be4e4d635eaef5430a06d90a77600647477"
+    },
+    {
+      "path": "overrides/config/c2me.toml",
+      "sha1": "de47e9165827fd56425f43c8209f6f3e98c30be7"
+    },
+    {
+      "path": "overrides/config/carbonconfig.cfg",
+      "sha1": "8504f5bc622bcb72de141365365103869ab5891e"
+    },
+    {
+      "path": "overrides/config/create-client.toml",
+      "sha1": "498fc51a3ee2b9b97479c5da3761eac070e5be69"
+    },
+    {
+      "path": "overrides/config/create-common.toml",
+      "sha1": "62ed6cc65a2043b7ddc4cb4f7c4f1d42855293de"
+    },
+    {
+      "path": "overrides/config/create-server.toml",
+      "sha1": "440fd52a3691a245ffef990c365b926e60cb89f8"
+    },
+    {
+      "path": "overrides/config/droneworks-common.toml",
+      "sha1": "44040a69c87672dbf013ee53b5a2f7616cea4625"
+    },
+    {
+      "path": "overrides/config/electroenergetics-client.toml",
+      "sha1": "6364d081789a4c3cfbffb6db97cf3dcb1f602060"
+    },
+    {
+      "path": "overrides/config/electroenergetics-server.toml",
+      "sha1": "4e995a9379d5b9f06753912dab0e6125d06f6004"
+    },
+    {
+      "path": "overrides/config/emi.css",
+      "sha1": "ce0fedbfa2556c8c1f1e320eb82af032ba81e8c3"
+    },
+    {
+      "path": "overrides/config/enchdesc.json",
+      "sha1": "7afc913d0110cfd7e1379ab056448b76feb6900b"
+    },
+    {
+      "path": "overrides/config/entityculling.json",
+      "sha1": "71d872172923ba0b593d8654bfd596f9520ddc8b"
+    },
+    {
+      "path": "overrides/config/ferritecore-mixin.toml",
+      "sha1": "a8af962ea8f0698377dba96a722ce21dedcde8cc"
+    },
+    {
+      "path": "overrides/config/flywheel-client.toml",
+      "sha1": "f0a10a5d8ae28915af6995bee1398768b85eb788"
+    },
+    {
+      "path": "overrides/config/fml.toml",
+      "sha1": "5448b202d300702f6b654b522bbd2c39743702c0"
+    },
+    {
+      "path": "overrides/config/guideme.toml",
+      "sha1": "8a311cab983d7ea0ebdc1566ec885c17c7f11f93"
+    },
+    {
+      "path": "overrides/config/immediatelyfast.json",
+      "sha1": "9005fdfb4eeaa64cf158b244b263aa5347d03db0"
+    },
+    {
+      "path": "overrides/config/infiniterailways-client.toml",
+      "sha1": "9b41d279be0db8bf24b17a6a51404d34fdbac906"
+    },
+    {
+      "path": "overrides/config/infiniterailways-common.toml",
+      "sha1": "2839b64a2ceef652c5c5d9e92f728a56e2da95e2"
+    },
+    {
+      "path": "overrides/config/iris-excluded.json",
+      "sha1": "20bd3420b5c911402ac289c154b56ac1dd8f84ba"
+    },
+    {
+      "path": "overrides/config/iris.properties",
+      "sha1": "55044e8d0dcb2220d5c454268a801daa894352d6"
+    },
+    {
+      "path": "overrides/config/jade/hide-blocks.json",
+      "sha1": "a503776a467ca75d97916f99bf665dbf64a521a9"
+    },
+    {
+      "path": "overrides/config/jade/hide-entities.json",
+      "sha1": "ef2152a130cc5ff42903c76e69c3e4279d94b9e7"
+    },
+    {
+      "path": "overrides/config/jade/jade.json",
+      "sha1": "ae3ef97881081e510963e5d173907f9488880e13"
+    },
+    {
+      "path": "overrides/config/jade/plugins.json",
+      "sha1": "cf302a4b1dc929cbb941ebacba2afb21f94fd53b"
+    },
+    {
+      "path": "overrides/config/jade/sort-order.json",
+      "sha1": "f17e7386c1d013486c365f3324b3ff24821706f3"
+    },
+    {
+      "path": "overrides/config/lambdynlights.toml",
+      "sha1": "f1802304ca2baab1cf4018c25267c203846fe7c2"
+    },
+    {
+      "path": "overrides/config/lithium.properties",
+      "sha1": "38f2993a7d80d0a6a25eb6182bd6898af24a16eb"
+    },
+    {
+      "path": "overrides/config/modernfix-common.toml",
+      "sha1": "67d29a1db4c6d7d97b4912e5ef3aae34347d3e38"
+    },
+    {
+      "path": "overrides/config/modernfix-mixins.properties",
+      "sha1": "4887209a72578160a1f024fbf118281e539fa7d6"
+    },
+    {
+      "path": "overrides/config/neoforge-client.toml",
+      "sha1": "90754349a7bc416f9242df9a24b821d8beccc15d"
+    },
+    {
+      "path": "overrides/config/neoforge-common.toml",
+      "sha1": "5a9caac83eb118eaf22abc37389f7b743e475fe1"
+    },
+    {
+      "path": "overrides/config/neoforge-server.toml",
+      "sha1": "6e589499975366719134967e8ad049ee10d8caac"
+    },
+    {
+      "path": "overrides/config/notenoughanimations.json",
+      "sha1": "94adfc50f01a8c0719b38b1c55818984ee8831a8"
+    },
+    {
+      "path": "overrides/config/offroad-server.toml",
+      "sha1": "1dc8951f873e490ae81989d878cb8b5101455d49"
+    },
+    {
+      "path": "overrides/config/ponder-client.toml",
+      "sha1": "deddc6f67e212577af0151dd6e0ddf7830a65d3e"
+    },
+    {
+      "path": "overrides/config/railways-untold/config.toml",
+      "sha1": "9c87e5ecbf68f77b49487a662f756cc2684ff611"
+    },
+    {
+      "path": "overrides/config/sable-client.toml",
+      "sha1": "e8f806b583ccda048e84a0bb6294e01968beea9e"
+    },
+    {
+      "path": "overrides/config/sable-common.toml",
+      "sha1": "00dc7fcbb01ea87c7020307e5481e174977f4d79"
+    },
+    {
+      "path": "overrides/config/sable-server.toml",
+      "sha1": "2ae72c8b6392b27c338bb2392ecf00733f032fe1"
+    },
+    {
+      "path": "overrides/config/seedgen.json",
+      "sha1": "fbbdfc8bee77719221e06324be181e102268f0df"
+    },
+    {
+      "path": "overrides/config/simulated-client.toml",
+      "sha1": "5ecd38c0dc2dc7245bbbb7ad0187a1196f816d2f"
+    },
+    {
+      "path": "overrides/config/simulated-server.toml",
+      "sha1": "1ab3343ed4a74008ad939c208a2536d7b3e79fe0"
+    },
+    {
+      "path": "overrides/config/sodium-mixins.properties",
+      "sha1": "5455463ee999b945c1cff8ae90f2b705e19fb86c"
+    },
+    {
+      "path": "overrides/config/sodium-options.json",
+      "sha1": "f94c57d0a992e4201e71401c82e2de166bb9bd48"
+    },
+    {
+      "path": "overrides/config/tmrv_plugins.json5",
+      "sha1": "68f24615533216a59f235eacff9c238735917277"
+    },
+    {
+      "path": "overrides/config/transition.json",
+      "sha1": "8b50cd4b9956dc3443acd38e47f80e23ff7712f5"
+    },
+    {
+      "path": "overrides/config/trender.json",
+      "sha1": "1ecd2edb27bfbc69f24e0cd52d3a22f98bdce8f0"
+    },
+    {
+      "path": "overrides/config/watut-client.toml",
+      "sha1": "af24b03bb2482372ddea6d81878d8975098dd25d"
+    },
+    {
+      "path": "overrides/config/watut-common.toml",
+      "sha1": "55781f5d0dc1d7975db99c09c5353ae1959594cb"
+    },
+    {
+      "path": "overrides/config/watut-item-arm-adjustments.json",
+      "sha1": "f998d4ccaf263904f7f8dbe35b0364f59722e7ac"
+    },
+    {
+      "path": "overrides/config/watut-server.toml",
+      "sha1": "f4bbad38e8c2253eab33bdd38a0a135c022b1786"
+    },
+    {
+      "path": "overrides/config/zfastnoise.mixin.properties",
+      "sha1": "355cf69c2e4d6c202950e929ea1b6e5bef6e1ade"
+    },
+    {
+      "path": "overrides/icon.png",
+      "sha1": "9197e216411dda553ad02e4cc6ac1afc454860ad"
+    },
+    {
+      "path": "overrides/options.txt",
+      "sha1": "1a3db88383bbbcd1de1cc639d6959eb8cf71fc1b"
     }
   ]
 }
