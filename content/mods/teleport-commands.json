@@ -1,0 +1,23 @@
+{
+  "name": "Teleport Commands",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "3ne670on",
+      "slug": "teleport-commands",
+      "versionId": "YoOeKNAU",
+      "versionNumber": "1.3.5",
+      "filename": "teleport_commands-1.21.1-v1.3.5.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/3ne670on/versions/YoOeKNAU/teleport_commands-1.21.1-v1.3.5.jar",
+      "sha1": "88370cc620ee8147c9eb9f5cc454da402935a793",
+      "sha512": "7be95c1520e03ef38395f3752f707630c581c25fdedcd5c381a64d2628081bbb563da22d41b2b8f4200e8d64b2b24ec1249b052a58889c12864aa6348c416fe0",
+      "fileSize": 149139
+    }
+  },
+  "dependents": [],
+  "clientSide": "unsupported",
+  "serverSide": "required"
+}

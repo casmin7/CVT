@@ -269,6 +269,10 @@
       "sha1": "d57a898f012f66c6f01e047b5a644b10679203c0"
     },
     {
+      "path": "content/mods/seamless-sleep.json",
+      "sha1": "212abbe8d1d7e1c0d10a5ee548a534c0d76ce1ae"
+    },
+    {
       "path": "content/mods/skinrestorer.json",
       "sha1": "17dc116af1a9ff91842ea4213ea163bbb1c1152a"
     },
@@ -287,6 +291,10 @@
     {
       "path": "content/mods/tectonic.json",
       "sha1": "a0b9340166b62240b27bbd62bd6cc96742b74019"
+    },
+    {
+      "path": "content/mods/teleport-commands.json",
+      "sha1": "aa274920d76bccfd3ff551d8dbe495e45432da68"
     },
     {
       "path": "content/mods/tmrv.json",
@@ -323,6 +331,10 @@
     {
       "path": "content/mods/xaeros-world-map.json",
       "sha1": "f2c7098c6ee20e3c841daaa1bf5524829201326e"
+    },
+    {
+      "path": "content/mods/yacl.json",
+      "sha1": "5fff043b330d06925128faf3fc3a70e8d6fd98e9"
     },
     {
       "path": "content/mods/yeetus-experimentus.json",
@@ -815,10 +827,6 @@
     {
       "path": "overrides/icon.png",
       "sha1": "9197e216411dda553ad02e4cc6ac1afc454860ad"
-    },
-    {
-      "path": "overrides/options.txt",
-      "sha1": "2a5302c3b05f1364d0c018fa014a535f0e2acb67"
     },
     {
       "path": "overrides/packweaver.jar",
