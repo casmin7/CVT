@@ -1,6 +1,6 @@
 # CVT
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 63 mods (21 dependencies), 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 62 mods (21 dependencies), 1 shader
 
 ## Contents
 
@@ -29,7 +29,6 @@
 - [Create: Infinite Railways](https://modrinth.com/project/create-infinite-railways) `0.3.1`
 - [Cubes Without Borders](https://modrinth.com/project/cubes-without-borders) `5.0.0+1.21.0.neoforge`
 - [Distant Horizons](https://modrinth.com/project/distanthorizons) `3.4.0-1.21.1`
-- [Distant Horizons SeedGen](https://modrinth.com/project/distant-horizons-seedgen) `0.9.1`
 - [Easy Villagers](https://modrinth.com/project/easy-villagers) `neoforge-1.21.1-1.1.49`
 - [EMI](https://modrinth.com/project/emi) `1.1.24+1.21.1+neoforge`
 - [Enchantment Descriptions](https://modrinth.com/project/enchantment-descriptions) `21.1.11`
