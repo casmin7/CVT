@@ -1,6 +1,6 @@
 # CVT
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 62 mods (21 dependencies), 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 63 mods (21 dependencies), 1 shader
 
 ## Contents
 
@@ -57,6 +57,7 @@
 - [Sodium](https://modrinth.com/project/sodium) `mc1.21.1-0.8.13-neoforge`
 - [Sodium Extra](https://modrinth.com/project/sodium-extra) `mc1.21.1-0.9.5+neoforge`
 - [Sort It Out!](https://modrinth.com/project/sort-it-out) `1.5.0+1.21.1`
+- [Steam 'n' Rails Neoforge](https://modrinth.com/project/create-steam-n-rails-1.21.1) `0.2.1+neoforge-mc1.21.1`
 - [Tectonic](https://modrinth.com/project/tectonic) `3.0.28-neoforge-21.1`
 - [TooManyRecipeViewers](https://modrinth.com/project/tmrv) `0.9.0+mc.21.1`
 - [Transparent AE2](https://modrinth.com/project/transparent-ae2) `1.21.1-1.2.0`

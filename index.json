@@ -121,8 +121,12 @@
       "sha1": "f99aee34122a6e5d173b4361f02b5698ff30f47a"
     },
     {
+      "path": "content/mods/create-steam-n-rails-1-21-1.json",
+      "sha1": "10e75329021a308ef6e91833f437db46ed2deae0"
+    },
+    {
       "path": "content/mods/create.json",
-      "sha1": "a1c9faf50ac348cdd7e6d295004dfa437f414d2f"
+      "sha1": "790a2b6c37b834cedee8330db124c0220bdc7b87"
     },
     {
       "path": "content/mods/cubes-without-borders.json",
@@ -346,7 +350,7 @@
     },
     {
       "path": "overrides/config/DistantHorizons.toml",
-      "sha1": "e39a5f697ff770dcde6147f58bd492bae4289ebc"
+      "sha1": "ccdc77c9532d3d908c4acc8c59ac3065d3898e02"
     },
     {
       "path": "overrides/config/MouseTweaks.cfg",
@@ -635,6 +639,10 @@
     {
       "path": "overrides/config/modular_backpacks-client.toml",
       "sha1": "0b66f7bdf31e037511358155ac627c328e1af995"
+    },
+    {
+      "path": "overrides/config/modular_backpacks-server.toml",
+      "sha1": "1e10484d9d3bdd3ef793a130358ad8a8fc69ab07"
     },
     {
       "path": "overrides/config/neoforge-client.toml",
