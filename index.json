@@ -693,6 +693,18 @@
       "sha1": "9fbafc853fa492a0a820a4509ff9b384a73c21b0"
     },
     {
+      "path": "overrides/config/railways-client.toml",
+      "sha1": "145e6cc32593924b41779cf9f39588d9a747b451"
+    },
+    {
+      "path": "overrides/config/railways-common.toml",
+      "sha1": "d53ad6bb85d5293ab80ee8c3983672f359084cd9"
+    },
+    {
+      "path": "overrides/config/railways-server.toml",
+      "sha1": "cdbf3bcff78325c86a969d4030471108746403a8"
+    },
+    {
       "path": "overrides/config/railways-untold/config.toml",
       "sha1": "9c87e5ecbf68f77b49487a662f756cc2684ff611"
     },
@@ -711,6 +723,14 @@
     {
       "path": "overrides/config/sable-server.toml",
       "sha1": "2ae72c8b6392b27c338bb2392ecf00733f032fe1"
+    },
+    {
+      "path": "overrides/config/seamless_sleep-server.toml",
+      "sha1": "3213cc5b465f018829bcd6352276712ae8b4ff4f"
+    },
+    {
+      "path": "overrides/config/seamless_sleep.toml",
+      "sha1": "7762c299be34694642efbae69d10633d37ed386f"
     },
     {
       "path": "overrides/config/seedgen.json",
@@ -819,6 +839,10 @@
     {
       "path": "overrides/config/xaeropatreon.txt",
       "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+    },
+    {
+      "path": "overrides/config/yacl.json5",
+      "sha1": "622920f29084efcd3a8d0b2a0ea0756fece182d2"
     },
     {
       "path": "overrides/config/zfastnoise.mixin.properties",
