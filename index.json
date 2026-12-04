@@ -46,7 +46,7 @@
     },
     {
       "path": "content/mods/balm.json",
-      "sha1": "26dc9a25719921ddc8a3674f5f8933407bba4cba"
+      "sha1": "d7a662965c239251fd605982020b517b6f0f1d88"
     },
     {
       "path": "content/mods/bookshelf-lib.json",
@@ -134,7 +134,7 @@
     },
     {
       "path": "content/mods/distanthorizons.json",
-      "sha1": "90c79d376f34b04a991e13c3d99747481236c2c7"
+      "sha1": "b8926d848ea94dbb838b955df6e95b4925cb5464"
     },
     {
       "path": "content/mods/easy-villagers.json",
@@ -150,7 +150,7 @@
     },
     {
       "path": "content/mods/entity-model-features.json",
-      "sha1": "cf51bf67f0e1e9f4f950d23458a1c6f3389395a4"
+      "sha1": "3d5d74ae9075c4a53d25eab7d28f478946e7e270"
     },
     {
       "path": "content/mods/entityculling.json",
@@ -306,7 +306,7 @@
     },
     {
       "path": "content/mods/waystones.json",
-      "sha1": "3a94b7cb6ac5bd1a01047568c0a6cf3fde54f875"
+      "sha1": "8e8e169a2bfebd32073a91c46b934abcbe41a87c"
     },
     {
       "path": "content/mods/what-are-they-up-to.json",
@@ -709,8 +709,12 @@
       "sha1": "1ab3343ed4a74008ad939c208a2536d7b3e79fe0"
     },
     {
+      "path": "overrides/config/skinrestorer/config.json",
+      "sha1": "2a889942ea0d4d0ebaa5375698050afff74facf0"
+    },
+    {
       "path": "overrides/config/sodium-extra-options.json",
-      "sha1": "8c05b0872681677482572aa30e9517546e149866"
+      "sha1": "9ec810f05ea9e2f0bdb89945ed4ef7e9679170c1"
     },
     {
       "path": "overrides/config/sodium-extra.properties",
@@ -810,7 +814,11 @@
     },
     {
       "path": "overrides/options.txt",
-      "sha1": "2b03addc9863e8eb379ef13af501577045f9e61a"
+      "sha1": "2a5302c3b05f1364d0c018fa014a535f0e2acb67"
+    },
+    {
+      "path": "overrides/packweaver.jar",
+      "sha1": "1a353c36e230b309dfaa261e8f4f722275ca4892"
     },
     {
       "path": "overrides/servers.dat",

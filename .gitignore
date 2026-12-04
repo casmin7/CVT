@@ -57,3 +57,4 @@ config/sodium-fingerprint.json
 xaero/
 overrides/config/iris.properties
 overrides/config/zfastnoise.mixin.properties
+overrides/options.txt

@@ -4,7 +4,7 @@
 
 ## Contents
 
-- [[EMF] Entity Model Features](https://modrinth.com/project/entity-model-features) `3.3.14-neoforge-1.21`
+- [[EMF] Entity Model Features](https://modrinth.com/project/entity-model-features) `3.3.15-neoforge-1.21`
 - [[ETF] Entity Texture Features](https://modrinth.com/project/entitytexturefeatures) `7.2.8-neoforge-1.21`
 - [Accessories](https://modrinth.com/project/accessories) `1.1.0-beta.54+1.21.1`
 - [Accessorify](https://modrinth.com/project/accessorify) `2.3.6+1.21.1`
@@ -28,7 +28,7 @@
 - [Create: Electro Energetics](https://modrinth.com/project/create-electro-energetics) `1.21.1-1.1.4`
 - [Create: Infinite Railways](https://modrinth.com/project/create-infinite-railways) `0.3.1`
 - [Cubes Without Borders](https://modrinth.com/project/cubes-without-borders) `5.0.0+1.21.0.neoforge`
-- [Distant Horizons](https://modrinth.com/project/distanthorizons) `3.3.3-1.21.1`
+- [Distant Horizons](https://modrinth.com/project/distanthorizons) `3.4.0-1.21.1`
 - [Distant Horizons SeedGen](https://modrinth.com/project/distant-horizons-seedgen) `0.9.1`
 - [Easy Villagers](https://modrinth.com/project/easy-villagers) `neoforge-1.21.1-1.1.49`
 - [EMI](https://modrinth.com/project/emi) `1.1.24+1.21.1+neoforge`
@@ -61,7 +61,7 @@
 - [TooManyRecipeViewers](https://modrinth.com/project/tmrv) `0.9.0+mc.21.1`
 - [Transparent AE2](https://modrinth.com/project/transparent-ae2) `1.21.1-1.2.0`
 - [Wakes Reforged](https://modrinth.com/project/wakes-reforged) `1.4.1`
-- [Waystones](https://modrinth.com/project/waystones) `21.1.47+neoforge-1.21.1`
+- [Waystones](https://modrinth.com/project/waystones) `21.1.48+neoforge-1.21.1`
 - [What Are They Up To (Watut)](https://modrinth.com/project/what-are-they-up-to) `1.21.0-1.2.7`
 - [Xaero Head Tracker](https://modrinth.com/project/xaero-head-tracker) `2.3.0+neoforge-1.21.1`
 - [Xaero's Minimap](https://modrinth.com/project/xaeros-minimap) `neoforge-1.21.1-26.6.0`
