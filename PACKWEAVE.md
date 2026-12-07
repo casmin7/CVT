@@ -1,6 +1,6 @@
 # CVT
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 64 mods (22 dependencies), 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 66 mods (22 dependencies), 1 shader
 
 ## Contents
 
@@ -27,6 +27,7 @@
 - [Create: Droneworks Simulated](https://modrinth.com/project/create-droneworks-simulated) `0.1.1`
 - [Create: Electro Energetics](https://modrinth.com/project/create-electro-energetics) `1.21.1-1.1.4`
 - [Create: Infinite Railways](https://modrinth.com/project/create-infinite-railways) `0.3.1`
+- [Create: Loconautics](https://modrinth.com/project/loconautics) `0.1.4BETA`
 - [Cubes Without Borders](https://modrinth.com/project/cubes-without-borders) `5.0.0+1.21.0.neoforge`
 - [Distant Horizons](https://modrinth.com/project/distanthorizons) `3.4.0-1.21.1`
 - [Easy Villagers](https://modrinth.com/project/easy-villagers) `neoforge-1.21.1-1.1.49`
@@ -52,6 +53,7 @@
 - [Ok Zoomer - It's Zoom!](https://modrinth.com/project/ok-zoomer) `10.0.0-beta.13+neo`
 - [Punchy!](https://modrinth.com/project/punchy-fpa) `3.2b`
 - [Reese's Sodium Options](https://modrinth.com/project/reeses-sodium-options) `mc1.21.1-2.2.6+neoforge`
+- [ScalableLux](https://modrinth.com/project/scalablelux) `0.1.0.1+neoforge.1cb1e91`
 - [Seamless Sleep](https://modrinth.com/project/seamless-sleep) `neoforge-1.21+1.21.1-2.5.3`
 - [Skin Restorer](https://modrinth.com/project/skinrestorer) `2.11.1+1.21-neoforge`
 - [Sodium](https://modrinth.com/project/sodium) `mc1.21.1-0.8.13-neoforge`

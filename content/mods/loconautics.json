@@ -1,0 +1,23 @@
+{
+  "name": "Create: Loconautics",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "VeDZqxHa",
+      "slug": "loconautics",
+      "versionId": "UFlwCsft",
+      "versionNumber": "0.1.4BETA",
+      "filename": "loconautics-0.1.4BETA.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/VeDZqxHa/versions/UFlwCsft/loconautics-0.1.4BETA.jar",
+      "sha1": "d79a687e210fa889a62d5b282ad4e48604d9732d",
+      "sha512": "3b6db7f26e46be64281c974ae9fc0cec652d52ae5215d56712ce4f919cb8df7a2ba972c65b9daaf0c8aa67f38764c8465fc20150aa3b763aa3152a90476ba02e",
+      "fileSize": 5282590
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

@@ -90,7 +90,7 @@
     },
     {
       "path": "content/mods/create-aeronautics.json",
-      "sha1": "8b8324c96d00a3e04f306de475bdb126ac076644"
+      "sha1": "978f16a717b4ee5be1cc4fe03af5b778b26a209b"
     },
     {
       "path": "content/mods/create-aeroworks.json",
@@ -126,7 +126,7 @@
     },
     {
       "path": "content/mods/create.json",
-      "sha1": "790a2b6c37b834cedee8330db124c0220bdc7b87"
+      "sha1": "e9f435166fd05acf26a6de84fd33c39389a11d8b"
     },
     {
       "path": "content/mods/cubes-without-borders.json",
@@ -221,6 +221,10 @@
       "sha1": "8fd80f7e6f4d7745cd27c794e76be4b336f131ef"
     },
     {
+      "path": "content/mods/loconautics.json",
+      "sha1": "dea136233d8b63dea176f173a25422184f475f43"
+    },
+    {
       "path": "content/mods/modernfix.json",
       "sha1": "b736badd55516e3e9c8e26f2e9110d658f362644"
     },
@@ -266,7 +270,11 @@
     },
     {
       "path": "content/mods/sable.json",
-      "sha1": "d57a898f012f66c6f01e047b5a644b10679203c0"
+      "sha1": "92a32776bd59c9c719e036db49b74cf95e0f3c53"
+    },
+    {
+      "path": "content/mods/scalablelux.json",
+      "sha1": "7187b7e1c43debd604b6f3650be0bf81f021a376"
     },
     {
       "path": "content/mods/seamless-sleep.json",
