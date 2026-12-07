@@ -42,7 +42,7 @@
     },
     {
       "path": "content/mods/architectury-api.json",
-      "sha1": "571a6806b1301fc7a408aa24e3db65015083e206"
+      "sha1": "8ec6962a7e31604cd6ac220ac27cfa4f1767589f"
     },
     {
       "path": "content/mods/balm.json",
@@ -241,6 +241,10 @@
       "sha1": "4837660e0b49a3f2969b23935545ac25765d70bd"
     },
     {
+      "path": "content/mods/notenoughrecipebook.json",
+      "sha1": "95eab75a8d9efb123bff4d05fd7eccb367f20afa"
+    },
+    {
       "path": "content/mods/ok-zoomer.json",
       "sha1": "bb4cf3cb3a22cc184ad2573693b02ba9645b426b"
     },
@@ -273,12 +277,12 @@
       "sha1": "92a32776bd59c9c719e036db49b74cf95e0f3c53"
     },
     {
-      "path": "content/mods/scalablelux.json",
-      "sha1": "7187b7e1c43debd604b6f3650be0bf81f021a376"
-    },
-    {
       "path": "content/mods/seamless-sleep.json",
       "sha1": "212abbe8d1d7e1c0d10a5ee548a534c0d76ce1ae"
+    },
+    {
+      "path": "content/mods/shatterbyte-lib.json",
+      "sha1": "ee82829f8cf51365d1751c8fc34e765d7894de40"
     },
     {
       "path": "content/mods/skinrestorer.json",

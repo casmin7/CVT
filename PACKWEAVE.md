@@ -1,6 +1,6 @@
 # CVT
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 66 mods (22 dependencies), 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 66 mods (23 dependencies), 1 shader
 
 ## Contents
 
@@ -50,10 +50,10 @@
 - [Modular Backpacks](https://modrinth.com/project/modular-backpacks) `0.2.12`
 - [Mouse Tweaks](https://modrinth.com/project/mouse-tweaks) `1.21-2.26.1-neoforge`
 - [Not Enough Animations](https://modrinth.com/project/not-enough-animations) `1.12.7`
+- [Not Enough Recipe Book [NERB]](https://modrinth.com/project/notenoughrecipebook) `0.6.2.1+1.21.1`
 - [Ok Zoomer - It's Zoom!](https://modrinth.com/project/ok-zoomer) `10.0.0-beta.13+neo`
 - [Punchy!](https://modrinth.com/project/punchy-fpa) `3.2b`
 - [Reese's Sodium Options](https://modrinth.com/project/reeses-sodium-options) `mc1.21.1-2.2.6+neoforge`
-- [ScalableLux](https://modrinth.com/project/scalablelux) `0.1.0.1+neoforge.1cb1e91`
 - [Seamless Sleep](https://modrinth.com/project/seamless-sleep) `neoforge-1.21+1.21.1-2.5.3`
 - [Skin Restorer](https://modrinth.com/project/skinrestorer) `2.11.1+1.21-neoforge`
 - [Sodium](https://modrinth.com/project/sodium) `mc1.21.1-0.8.13-neoforge`
