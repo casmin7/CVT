@@ -1,6 +1,6 @@
 # CVT
 
-**Minecraft 1.21.1 · NeoForge 21.1.268**, 66 mods (23 dependencies), 1 shader
+**Minecraft 1.21.1 · NeoForge 21.1.268**, 67 mods (23 dependencies), 2 shaders
 
 ## Contents
 
@@ -18,7 +18,9 @@
 - [Carry On](https://modrinth.com/project/carry-on) `2.2.6`
 - [Chat Heads](https://modrinth.com/project/chat-heads) `0.15.7`
 - [Climbable Ropes for Create Aeronautics](https://modrinth.com/project/create-aeronautics-climbable-rope) `2.2.3`
+- [Colorwheel](https://modrinth.com/project/colorwheel) `1.3.3+mc1.21.1`
 - [Comforts](https://modrinth.com/project/comforts) `9.0.5+1.21.1`
+- [Complementary Shaders - Reimagined](https://modrinth.com/project/complementary-reimagined) `r5.10.1`
 - [Concurrent Chunk Management Engine (NeoForge)](https://modrinth.com/project/c2me-neoforge) `0.4.0-alpha.0.124+1.21.1`
 - [Create](https://modrinth.com/project/create) `6.0.10+mc1.21.1`
 - [Create Aero Radars](https://modrinth.com/project/create-aero-radars) `0.1.1-1.21.1`

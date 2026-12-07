@@ -73,6 +73,10 @@
       "sha1": "c3e55ee54f9f8414af1ca30ea8e3de904be6f258"
     },
     {
+      "path": "content/mods/colorwheel.json",
+      "sha1": "cd02d63f5521b40ea636b2e78ae6d46379fea8ff"
+    },
+    {
       "path": "content/mods/comforts.json",
       "sha1": "5671d8e7b64494a4a54c9f13222d4ca3686e046f"
     },
@@ -126,7 +130,7 @@
     },
     {
       "path": "content/mods/create.json",
-      "sha1": "e9f435166fd05acf26a6de84fd33c39389a11d8b"
+      "sha1": "dc3ef7fcf35ee45104cd5fbd2e38ee4995b68fd1"
     },
     {
       "path": "content/mods/cubes-without-borders.json",
@@ -186,7 +190,7 @@
     },
     {
       "path": "content/mods/iris.json",
-      "sha1": "60466550b7305373776574b244d3f3fbb6fd8f67"
+      "sha1": "0d8f8521343f95729ccdc3efe443b51fe910fd99"
     },
     {
       "path": "content/mods/jade.json",
@@ -274,7 +278,7 @@
     },
     {
       "path": "content/mods/sable.json",
-      "sha1": "92a32776bd59c9c719e036db49b74cf95e0f3c53"
+      "sha1": "665226072e8bea14882ad7ea55f6ede75111dd07"
     },
     {
       "path": "content/mods/seamless-sleep.json",
@@ -355,6 +359,10 @@
     {
       "path": "content/mods/zfastnoise.json",
       "sha1": "757320931c822e7a1e38edb991436e7f96d9123a"
+    },
+    {
+      "path": "content/shaders/complementary-reimagined.json",
+      "sha1": "24c47894c82684e6be29bad82870abb4d2e76ad1"
     },
     {
       "path": "content/shaders/miniature-shader.json",
@@ -442,7 +450,7 @@
     },
     {
       "path": "overrides/config/c2me.toml",
-      "sha1": "de47e9165827fd56425f43c8209f6f3e98c30be7"
+      "sha1": "7343b301d53c685648e440f7a4036b890a047e3e"
     },
     {
       "path": "overrides/config/carbonconfig.cfg",
@@ -469,6 +477,10 @@
       "sha1": "0adfdb54f604924b407b01ee0f6789c4bb713b52"
     },
     {
+      "path": "overrides/config/colorwheel-client.toml",
+      "sha1": "d6ff90bd9560e0b6ecf08688b7b8fc78c52f5e19"
+    },
+    {
       "path": "overrides/config/comforts-common.toml",
       "sha1": "a29e58f68685f01f8c6d98e436f13fe0e7c492df"
     },
@@ -486,7 +498,7 @@
     },
     {
       "path": "overrides/config/create-server.toml",
-      "sha1": "440fd52a3691a245ffef990c365b926e60cb89f8"
+      "sha1": "cd77e80a1d8f193807333e914d68fac3d8cd29ea"
     },
     {
       "path": "overrides/config/create_aero_radar-server.toml",
@@ -630,7 +642,7 @@
     },
     {
       "path": "overrides/config/lambdynlights.toml",
-      "sha1": "3d227dd64ff7ccf5e4a08e67276aa333935c771c"
+      "sha1": "6a5bfb777d54aebcf57a1c3dc60fe44c98903332"
     },
     {
       "path": "overrides/config/liteminer/liteminer-client.toml",
@@ -647,6 +659,18 @@
     {
       "path": "overrides/config/lithostitched.json",
       "sha1": "9ae03c2dafdba47d9518aae1865d20e5abadbe03"
+    },
+    {
+      "path": "overrides/config/loconautics-client.toml",
+      "sha1": "e46d74a48bbd1730c2d1b34bda1ab5b2584fe244"
+    },
+    {
+      "path": "overrides/config/loconautics-experimental.toml",
+      "sha1": "5580cb5b42410fbf9a1155ecf0535dd093330682"
+    },
+    {
+      "path": "overrides/config/loconautics-server.toml",
+      "sha1": "82dfe093506ed3c7a58fa370d1e5d10b8b2694f3"
     },
     {
       "path": "overrides/config/modernfix-common.toml",
@@ -675,6 +699,18 @@
     {
       "path": "overrides/config/neoforge-server.toml",
       "sha1": "6e589499975366719134967e8ad049ee10d8caac"
+    },
+    {
+      "path": "overrides/config/nerb/client.yaml",
+      "sha1": "1c04249134a7a706d26cf99baca024baac53593a"
+    },
+    {
+      "path": "overrides/config/nerb/compat/emi.yaml",
+      "sha1": "c45f1aa4c10b91c8ff656bb95276376bd14f29e7"
+    },
+    {
+      "path": "overrides/config/nerb/server.yaml",
+      "sha1": "0f92695b30b3a989c424581d0e5a18d05ba8194b"
     },
     {
       "path": "overrides/config/notenoughanimations.json",
@@ -774,7 +810,7 @@
     },
     {
       "path": "overrides/config/sodium-options.json",
-      "sha1": "f94c57d0a992e4201e71401c82e2de166bb9bd48"
+      "sha1": "d765f2ae5a5f66d8959683081dcb56142cf861fa"
     },
     {
       "path": "overrides/config/sort_it_out/client_preferences.json5",

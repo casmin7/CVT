@@ -216,8 +216,16 @@ chunk_rebuild_scheduler = "culling"
 				air_to_air_missile = true
 				folding_landing_gear_contraption = true
 
+			[light_sources.settings.entities.railways]
+				conductor = true
+				benchcart = true
+				jukeboxcart = true
+
 			[light_sources.settings.entities.ae2]
 				tiny_tnt_primed = true
+
+			[light_sources.settings.entities.loconautics]
+				hose_spray = true
 
 [debug]
 	active_dynamic_lighting_cells = false
