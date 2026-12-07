@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "1jDdpgcc",
       "slug": "carbon-config",
-      "versionId": "v0OYRX00",
-      "versionNumber": "2.0.3",
-      "filename": "CarbonConfig-Neoforge-1.21.1-2.0.3.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/1jDdpgcc/versions/v0OYRX00/CarbonConfig-Neoforge-1.21.1-2.0.3.jar",
-      "sha1": "341252a8a57211cf62488d0e24ae2f10ce3bc2e6",
-      "sha512": "4aab1ed5e2f8857559e821239f6f2d04f607c2748137b81b2f99b2fa03888ab3e3fb02de49cd4d27f2da69cbabb7e36959f724f341a72c09e28cb8a1fef3978a",
-      "fileSize": 1289008
+      "versionId": "cnCG5wio",
+      "versionNumber": "2.1.0",
+      "filename": "CarbonConfig-Neoforge-1.21.1-2.1.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/1jDdpgcc/versions/cnCG5wio/CarbonConfig-Neoforge-1.21.1-2.1.0.jar",
+      "sha1": "a3a8c42d82665c77cff091c5867b5efa5e0e9419",
+      "sha512": "353389a3e1aacead6c1301445281c5dc06f449bffa45b27eac98753eba88df3743a2dc42f4d92a39bbef9ccb462294c3c76a51f655310ba5fca2bce3b3a8ecb3",
+      "fileSize": 1306831
     }
   },
   "dependents": [
